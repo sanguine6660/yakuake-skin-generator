@@ -5078,7 +5078,7 @@ dependencies = [
 
 [[package]]
 name = "yakuake-skin-generator"
-version = "1.2.1"
+version = "1.2.2"
 dependencies = [
  "clap",
  "dirs",
