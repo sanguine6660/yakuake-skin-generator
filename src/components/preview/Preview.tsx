@@ -24,6 +24,7 @@ import type { RgbColor, SkinConfig } from '../../types'
 import { generateAllAssets } from '../../utils/svgGenerators'
 import { deriveKonsoleBackground } from '../../utils/colors'
 import { warmIconMarkupCache } from '../../utils/iconRenderer'
+import type { CSSProperties } from 'preact'
 
 interface PreviewProps {
     config: SkinConfig
@@ -104,7 +105,7 @@ export const Preview = ({ config }: PreviewProps) => {
         onMouseUp: () => setButtonStates((prev) => ({ ...prev, [assetBase]: 'over' })),
     })
 
-    const tiledBackground = (assetName: string): preact.JSX.CSSProperties => ({
+    const tiledBackground = (assetName: string): CSSProperties => ({
         backgroundImage: `url("${uris[assetName]}")`,
         backgroundRepeat: 'repeat-x',
         backgroundSize: 'auto 100%',
