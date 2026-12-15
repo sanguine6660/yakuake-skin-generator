@@ -2,7 +2,7 @@
 name = "yakuake-skin-generator"
 version = "1.2.2"
 description = "Create, customize, and install custom Yakuake terminal skins"
-authors = ["sanguine6660"]
+authors = ["sanguine6660", "yaxarax"]
 edition = "2021"
 
 [lib]
